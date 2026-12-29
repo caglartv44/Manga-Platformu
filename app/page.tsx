@@ -1,1 +1,6 @@
-export defaylt function Page() { return <h1>Merhaba</h1>; }
+  return (
+    <main>
+      <h1>Manga Sitem</h1>
+    </main>
+  );
+}
